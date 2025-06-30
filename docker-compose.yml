@@ -61,7 +61,6 @@ services:
       - "milvus"
     volumes:
       - ./config.yaml:/app/config.yaml:ro
-    restart: unless-stopped
 
 networks:
   default:
