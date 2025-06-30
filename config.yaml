@@ -1,0 +1,20 @@
+# Vector Starter Configuration
+
+# Milvus database configuration
+milvus:
+  host: "localhost"
+  port: 19530
+  username: ""
+  password: ""
+  database: "default"
+  collection: "image_vectors"
+
+# HTTP server configuration
+server:
+  host: "localhost"
+  port: 8080
+
+# Vector processing configuration
+vector:
+  dimension: 512
+  model: "resnet50" 
