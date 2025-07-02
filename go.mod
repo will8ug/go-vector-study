@@ -1,4 +1,4 @@
-module io/vector-starter
+module io/picture-to-vector
 
 go 1.24.4
 

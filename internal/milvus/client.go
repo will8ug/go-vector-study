@@ -5,9 +5,9 @@ import (
 	"fmt"
 	"time"
 
-	"io/vector-starter/internal/config"
-	"io/vector-starter/internal/logger"
-	"io/vector-starter/internal/types"
+	"io/picture-to-vector/internal/config"
+	"io/picture-to-vector/internal/logger"
+	"io/picture-to-vector/internal/types"
 
 	"github.com/milvus-io/milvus-sdk-go/v2/client"
 	"github.com/milvus-io/milvus-sdk-go/v2/entity"

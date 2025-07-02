@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"net/http"
 
-	"io/vector-starter/internal/config"
-	"io/vector-starter/internal/logger"
-	"io/vector-starter/internal/server"
+	"io/picture-to-vector/internal/config"
+	"io/picture-to-vector/internal/logger"
+	"io/picture-to-vector/internal/server"
 
 	"github.com/spf13/cobra"
 )

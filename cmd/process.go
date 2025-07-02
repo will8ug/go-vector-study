@@ -5,10 +5,10 @@ import (
 	"os"
 	"path/filepath"
 
-	"io/vector-starter/internal/config"
-	"io/vector-starter/internal/logger"
-	"io/vector-starter/internal/processor"
-	"io/vector-starter/internal/vectorizer"
+	"io/picture-to-vector/internal/config"
+	"io/picture-to-vector/internal/logger"
+	"io/picture-to-vector/internal/processor"
+	"io/picture-to-vector/internal/vectorizer"
 
 	"github.com/spf13/cobra"
 )

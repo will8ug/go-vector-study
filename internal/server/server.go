@@ -8,10 +8,10 @@ import (
 	"os"
 	"path/filepath"
 
-	"io/vector-starter/internal/config"
-	"io/vector-starter/internal/logger"
-	"io/vector-starter/internal/processor"
-	"io/vector-starter/internal/vectorizer"
+	"io/picture-to-vector/internal/config"
+	"io/picture-to-vector/internal/logger"
+	"io/picture-to-vector/internal/processor"
+	"io/picture-to-vector/internal/vectorizer"
 
 	"github.com/gorilla/mux"
 )
@@ -72,7 +72,7 @@ func (s *Server) healthHandler(w http.ResponseWriter, r *http.Request) {
 	w.WriteHeader(http.StatusOK)
 	json.NewEncoder(w).Encode(map[string]string{
 		"status": "healthy",
-		"service": "vector-starter",
+		"service": "picture-to-vector",
 	})
 }
 

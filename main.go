@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"os"
 
-	"io/vector-starter/cmd"
-	"io/vector-starter/internal/config"
-	"io/vector-starter/internal/logger"
+	"io/picture-to-vector/cmd"
+	"io/picture-to-vector/internal/config"
+	"io/picture-to-vector/internal/logger"
 
 	"github.com/spf13/cobra"
 )
@@ -23,7 +23,7 @@ func main() {
 
 	// Create root command
 	rootCmd := &cobra.Command{
-		Use:   "vector-starter",
+		Use:   "picture-to-vector",
 		Short: "Convert JPEG images to vectors and store in Milvus",
 		Long: `A Go application that converts JPEG images to vector embeddings
 and stores them in a Milvus vector database for similarity search.`,

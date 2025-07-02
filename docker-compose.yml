@@ -1,5 +1,3 @@
-version: '3.5'
-
 services:
   etcd:
     container_name: milvus-etcd
@@ -44,9 +42,9 @@ services:
       - "etcd"
       - "minio"
 
-  vector-starter:
-    build: .
-    container_name: vector-starter
+  picture-to-vector:
+    image: picture-to-vector:latest
+    container_name: picture-to-vector
     ports:
       - "8080:8080"
     environment:
@@ -64,4 +62,4 @@ services:
 
 networks:
   default:
-    name: milvus 
+    name: milvus

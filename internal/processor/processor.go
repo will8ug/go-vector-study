@@ -7,10 +7,10 @@ import (
 	"os"
 	"time"
 
-	"io/vector-starter/internal/logger"
-	"io/vector-starter/internal/milvus"
-	"io/vector-starter/internal/types"
-	"io/vector-starter/internal/vectorizer"
+	"io/picture-to-vector/internal/logger"
+	"io/picture-to-vector/internal/milvus"
+	"io/picture-to-vector/internal/types"
+	"io/picture-to-vector/internal/vectorizer"
 
 	"github.com/google/uuid"
 )

@@ -1,4 +1,4 @@
-# Vector Starter
+# Picture to Vector
 
 A Go application that converts JPEG images to vector embeddings and stores them in a Milvus vector database for similarity search.
 
@@ -21,7 +21,7 @@ A Go application that converts JPEG images to vector embeddings and stores them 
 1. Clone the repository:
 ```bash
 git clone <repository-url>
-cd go-vector-study
+cd go-picture-to-vector
 ```
 
 2. Install dependencies:
@@ -63,8 +63,6 @@ docker run -d --name milvus-standalone \
 Create a `docker-compose.yml` file:
 
 ```yaml
-version: '3.5'
-
 services:
   etcd:
     container_name: milvus-etcd
@@ -162,7 +160,7 @@ curl -X POST -H "Content-Type: application/json" \
 ## Project Structure
 
 ```
-go-vector-study/
+go-picture-to-vector/
 ├── main.go                 # Application entry point
 ├── go.mod                  # Go module file
 ├── config.yaml             # Configuration file
@@ -203,7 +201,7 @@ The application can be configured using:
 ### Building
 
 ```bash
-go build -o vector-starter main.go
+go build -o picture-to-vector main.go
 ```
 
 ### Testing
@@ -216,10 +214,10 @@ go test ./...
 
 ```bash
 # Build Docker image
-docker build -t vector-starter .
+docker build -t picture-to-vector .
 
 # Run with configuration
-docker run -v $(pwd)/config.yaml:/app/config.yaml vector-starter serve
+docker run -v $(pwd)/config.yaml:/app/config.yaml picture-to-vector serve
 ```
 
 ## Notes
